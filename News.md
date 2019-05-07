@@ -1,0 +1,1 @@
+Can see all news posts
